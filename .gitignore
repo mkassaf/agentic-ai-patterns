@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# API Keys — NEVER commit these
+.env
+.env.*
+
+# Agent-generated files (created at runtime)
+learned_skills.json
+episodic_memory.json
+procedural_memory.json
+output/
+reports/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+push_to_github.sh
